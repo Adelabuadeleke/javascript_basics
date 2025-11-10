@@ -54,3 +54,32 @@ console.log("current sum reassignment is: ", newSum);
 /**
  * Objects
  **/
+
+/**
+ * DOM
+ **/
+
+// get element by id
+const btn = document.getElementById("btn");
+console.log(btn);
+
+// get element by className
+const p = document.getElementsByClassName("paragraph");
+console.log(p);
+
+// get element by tagName
+const spn = document.getElementsByTagName("span");
+console.log(spn);
+
+// query selector
+const sftwr = document.querySelector(".software");
+console.log(sftwr);
+
+// query selector All
+const sftwr2 = document.querySelectorAll(".software");
+console.log(sftwr2);
+
+// EventsListeners
+btn.addEventListener("click", () => {
+  console.log("you are a minor");
+});
